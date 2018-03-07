@@ -29,7 +29,7 @@ This document provides installation, deployment and usage instructions for the a
 * Highlight Release:  1.0 or better
 
 # CAST AIP to Highlight Service
-1. Download the AIP2Highlight.zip file containing both the AIP to Highlight service and Jenkins Plugin hpi file. 
+1. Download the [AIP2Highlight.zip](https://github.com/CAST-Extend/com.castsoftware.uc.aip2hl/blob/master/AIP2Highlight.zip) file containing both the AIP to Highlight service and Jenkins Plugin hpi file. 
 1. Unpack the contents of the zip file onto a folder on the destination server
  ![](https://github.com/CAST-Extend/com.castsoftware.uc.aip2hl/blob/master/img/image001.png)
 1. Update application.yaml file, located in the .\config folder.  This configuraiton file is divided into three parts, AAD, Highlight and CAST database.  Each section may need to be modified to fit the installation enviroment.  
