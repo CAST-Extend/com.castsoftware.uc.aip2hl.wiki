@@ -62,9 +62,29 @@ Before an application can be analyzed it must first be created.  This is accompl
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.aip2hl/blob/master/img/image002.png)
 
-# REST functionality
-| /ping| provides a simple means of testing connectivity to the service | 
+## REST functionality
+| /ping| run a highlight analysis | 
 | ------------- | -------------  |
 |Method	| GET \| POST |
 |Response |	{ code: int, message: "pong" } |
 
+| /runHighlight| provides a simple means of testing connectivity to the service | 
+| ------------- | -------------  |
+|Method	| GET \| POST |
+|Response | { code: int, message: { status: int, message: String } }
+
+| /runStatus| provides information on the current stage and status of the analysis | 
+| ------------- | -------------  |
+|Method	| GET \| POST |
+| Input | { runId: String } |
+|Response | { code: int, message: { status: int, message: String } }
+
+| /allApplications| List all available applications | 
+| ------------- | -------------  |
+|Method	| GET \| POST |
+|Response | { code: int, message: { status: int, message: AADApplication[]} } }
+
+## Jenkins Plugin
+The Jenkins plugin allows an application to be run directly as part of a Jenkins job.  The application must already exist in the Highlight dashboard and the service running on a server with access to the CAST deployment folder.  To enable the use of the plugin select "AIP to Highghlight" from the job's "Add build step" button.  The user is then presented with a means to add the AIP to Highlight REST API URL and select an application to be analyzed.  If the list is not displayed, check the connection by clicking the "Test Connection" button.   
+![](https://github.com/CAST-Extend/com.castsoftware.uc.aip2hl/blob/master/img/image004.png)
+While running the analysis status will be displayed in the Jenkins consol and on the AIP to Highlight consol.  
