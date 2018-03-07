@@ -87,4 +87,4 @@ Before an application can be analyzed it must first be created.  This is accompl
 ## Jenkins Plugin
 The Jenkins plugin allows an application to be run directly as part of a Jenkins job.  The application must already exist in the Highlight dashboard and the service running on a server with access to the CAST deployment folder.  To enable the use of the plugin select "AIP to Highghlight" from the job's "Add build step" button.  The user is then presented with a means to add the AIP to Highlight REST API URL and select an application to be analyzed.  If the list is not displayed, check the connection by clicking the "Test Connection" button.   
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.aip2hl/blob/master/img/image004.png)
-While running the analysis status will be displayed in the Jenkins consol and on the AIP to Highlight consol.  
+While running the analysis status will be displayed in the Jenkins console and on the AIP to Highlight console.  
