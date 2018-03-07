@@ -44,3 +44,27 @@ This document provides installation, deployment and usage instructions for the a
 >* Open an adminstrative command prompt 
 >* goto the folder the AIP2HL.zip was unpacked to
 >* run "AIP2Highlight.exe install"
+
+# CAST AIP to Highlight Jenkins Plugin 
+1. Login to Jenkins and go to the Manage Plugin screen (Manage Jenkins → Manager Plugins)
+1. Go to the Advanced tab - Upload Plugin section
+1. Click on the Choose File button and locate the castHLJenkinsPlugin.hpi file (this file is unpacked as part of the AIP2HL.zip)
+1. Click the Upload button
+1. If requested, restart Jenkins
+
+# Usage 
+There are two parts to this extension, a REST service and Jenkins plugin. All functionality, except Highight application creation, can be performed using either.
+
+## AIP to Highlight Service 
+The REST service can be access by making a REST call or via the build in web based front end.  It is used to create an application in Highlight portal, run the analysis and upload the results.  Using the front end the user is presented with a list of all applications available in the CAST Analyitics Dashboard and provided a means to first create the application in Hilight, then analalyze and upload the results to the Highlight dashboard.  
+
+Before an application can be analyzed it must first be created.  This is accomplished using the "New" link found in the action column for each application. Once an application is created in Highlight a checkbox will be shown next to the application name.  To run an analysis check one or more of these checkboxes and click the Analyze button.  Now the application('s) will appear in the Analysis Progress list, showing the current step and status of the analysis. 
+
+![](https://github.com/CAST-Extend/com.castsoftware.uc.aip2hl/blob/master/img/image002.png)
+
+# REST functionality
+| /ping| provides a simple means of testing connectivity to the service | 
+| ------------- | -------------  |
+|Method	| GET \| POST |
+|Response |	{ code: int, message: "pong" } |
+
