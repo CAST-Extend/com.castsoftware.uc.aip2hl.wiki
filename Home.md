@@ -30,17 +30,17 @@ This document provides installation, deployment and usage instructions for the a
 
 # CAST AIP to Highlight Service
 1. Download the AIP2Highlight.zip file containing both the AIP to Highlight service and Jenkins Plugin hpi file. 
-2. Unpack the contents of the zip file onto a folder on the destination server
+1. Unpack the contents of the zip file onto a folder on the destination server
  ![](https://github.com/CAST-Extend/com.castsoftware.uc.aip2hl/blob/master/img/image001.png)
-3. Update application.yaml file, located in the .\config folder.  This configuraiton file is divided into three parts, AAD, Highlight and CAST database.  Each section may need to be modified to fit the installation enviroment.  
- * AAD 
- * This section contains login information for the CAST Analyitics Dashboard, which is used to retrive the application list.
- * Highlight
- * This section contains information used to configure the Highlight dashboard and automation API.  The user will need access to create, update and upload applicaitons into Highlight. 
- * Datasource
- * This section contains information on the CAST Database connection.  The tool is reading the database to locate the source code and needs to be able to access all CAST management schema's. 
+1. Update application.yaml file, located in the .\config folder.  This configuraiton file is divided into three parts, AAD, Highlight and CAST database.  Each section may need to be modified to fit the installation enviroment.  
+>* AAD 
+>* This section contains login information for the CAST Analyitics Dashboard, which is used to retrive the application list.
+>* Highlight
+>* This section contains information used to configure the Highlight dashboard and automation API.  The user will need access to create, update and upload applicaitons into Highlight. 
+>* Datasource
+>* This section contains information on the CAST Database connection.  The tool is reading the database to locate the source code and needs to be able to access all CAST management schema's. 
 4. The service is run using the runAIP2Highlight.bat file.  This file may need to be adjusted, depending on the server drive mapping and application.yaml configuration.
 1. Install the service
-> * Open an adminstrative command prompt 
-> * goto the folder the AIP2HL.zip was unpacked to
-> * run "AIP2Highlight.exe install"
+>* Open an adminstrative command prompt 
+>* goto the folder the AIP2HL.zip was unpacked to
+>* run "AIP2Highlight.exe install"
