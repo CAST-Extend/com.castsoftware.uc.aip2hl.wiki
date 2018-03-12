@@ -1,4 +1,6 @@
 # Overview
+CAST AIP to Highlight is used to analyze, in Highlight, source code that has previously been analyzed using AIP. To work properly the application must have at least one snapshot in the Application Analytics Dashboard (AAD).  This package includes a Jenkins plugin, allowing the automatic rescan of applications into Hightlight. 
+  
 ## Target audience
 This document is to be used by the CAST Delivery Specialist or onsite administrator.  The user will need a working knowledge of the onsite CAST AIP environment Jenkins and Highlight.  
 ## Summary
