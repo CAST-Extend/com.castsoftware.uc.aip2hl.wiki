@@ -36,9 +36,9 @@ This document provides installation, deployment and usage instructions for the a
  ![](https://github.com/CAST-Extend/com.castsoftware.uc.aip2hl/blob/master/img/image001.png)
 1. Update application.yaml file, located in the .\config folder.  This configuraiton file is divided into three parts, AAD, Highlight and CAST database.  Each section may need to be modified to fit the installation enviroment.  
 >* AAD 
->* This section contains login information for the CAST Analyitics Dashboard, which is used to retrive the application list.
+>* This section contains login information for the CAST Analytics Dashboard, which is used to retrieve the application list.
 >* Highlight
->* This section contains information used to configure the Highlight dashboard and automation API.  The user will need access to create, update and upload applicaitons into Highlight. 
+>* This section contains information used to configure the Highlight dashboard and automation API.  The user will need access to create, update and upload applications into Highlight. 
 >* Datasource
 >* This section contains information on the CAST Database connection.  The tool is reading the database to locate the source code and needs to be able to access all CAST management schema's. 
 4. The service is run using the runAIP2Highlight.bat file.  This file may need to be adjusted, depending on the server drive mapping and application.yaml configuration.
