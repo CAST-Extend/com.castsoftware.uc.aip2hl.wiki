@@ -13,14 +13,14 @@ This document provides installation, deployment and usage instructions for the a
 ### CAST AIP 2 Hightlight Service
 | Version  | Author | Description |
 | ------------- | ------------- | ------------- |
-| 1.0  | Nevin Kaplan  | Initial Version |
+| 1.0.0  | Nevin Kaplan  | Initial Version |
+| 1.1.0  | Nevin Kaplan  | Security Update |
 |  |  |  |
 
 ### CAST AIP 2 Hightlight Jenkins Plugin
 | Version  | Author | Description |
 | ------------- | ------------- | ------------- |
 | 1.0.0  | Nevin Kaplan  | Initial Version |
-| 1.1.0  | Nevin Kaplan  | Security Update |
 |  |  |  |
 
 # Use Cases
