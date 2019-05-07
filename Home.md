@@ -59,7 +59,7 @@ This document provides installation, deployment and usage instructions for the a
 There are two parts to this extension, a REST service and Jenkins plugin. All functionality, except Highight application creation, can be performed using either.
 
 ## AIP to Highlight Service 
-The REST service can be access by making a REST call or via the build in web based front end.  It is used to create an application in Highlight portal, run the analysis and upload the results.  Using the front end the user is presented with a list of all applications available in the CAST Analyitics Dashboard and provided a means to first create the application in Hilight, then analalyze and upload the results to the Highlight dashboard.  
+The REST service can be access by making a REST call or via the build in web based front end. It is used to create an application in Highlight portal, run the analysis and upload the results. Using the front end, the user is presented with a list of all applications available in the CAST Analytics Dashboard and provided a means to first create the application in Highlight, then analyze and upload the results to the Highlight dashboard. 
 
 Before an application can be analyzed it must first be created.  This is accomplished using the "New" link found in the action column for each application. Once an application is created in Highlight a checkbox will be shown next to the application name.  To run an analysis check one or more of these checkboxes and click the Analyze button.  Now the application('s) will appear in the Analysis Progress list, showing the current step and status of the analysis. 
 
